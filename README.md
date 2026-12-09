@@ -34,18 +34,9 @@ pv-bess-review-search-analysis/
 └── README.md
 ```
 
-## Information Sources and Search Protocol
+## Search Protocol and Model Configuration
 
-Database searches were conducted between August and October 2026, with final export and API checks completed on 17–20 November 2026:
-
-| Source | Main coverage | Fields searched | Last searched | Notes |
-| --- | --- | --- | --- | --- |
-| IEEE Xplore | IEEE, IET, and partner publications in electrical engineering | Document title, abstract, author keywords | 17–20 Nov 2026 | Date of manual CSV export files; `merge_dedup.py` combines `Author Keywords` and `IEEE Terms`. |
-| Compendex | Engineering literature from journals, conferences, and other publishers | Title, abstract, controlled and uncontrolled terms (`KY`) | 17–20 Nov 2026 | Manual CSV exports; `merge_dedup.py` combines `Controlled/Subject terms` and `Uncontrolled terms`. |
-| OSTI.gov | Technical reports and papers of U.S. Department of Energy laboratories | Default query (`q`), filtered locally by title and abstract | 20 Nov 2026 | 110 of 21,100 unique API records matched the full Boolean chains locally. |
-| Other methods | Reports/websites (UN, World Bank, NREL, local Haiti/Puerto Rico sources), theses, citation tracking | Manual search | 20 Nov 2026 | Identified outside automated database exports. |
-
-### Database Query Notes and Model Configuration
+- Database searches were run between August and October 2026, with final exports and API checks on 17–20 November 2026 (IEEE Xplore and Compendex through manual CSV export, OSTI.gov through its API). Of 21,100 unique OSTI records retrieved, 110 matched the full Boolean chains locally. Search strings, fields searched, and database coverage are reported in the manuscript.
 
 - **OSTI.gov Boolean workaround**: Because the OSTI web interface treats `OR` as `AND`, `01_literature_selection/osti_fetch.py` decomposes each search chain (`CHAINS` IDs `1, 2, 5, 6, 10`) into `block1 AND block2` API queries (stripping ambiguous acronyms such as `SoC` from API calls while keeping them in local matching) and evaluates the full Boolean expression over title and abstract in Python.
 - **Embedding model**: `02_screening_ranking/embed_rank.py` defaults to `sentence-transformers/all-mpnet-base-v2` (`max_seq_length = 256`, L2-normalized cosine similarity standardized via z-scores, eligibility weight `0.5`, `--combine best_rank` with `rrf_k = 60.0`, and `40` candidates per topic).
