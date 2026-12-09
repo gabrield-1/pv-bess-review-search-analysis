@@ -1,26 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 668" width="620" height="668" role="img" aria-label="Screening algorithm flowchart">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 484" width="440" height="444" role="img" aria-label="Screening algorithm flowchart">
   <defs>
-    <marker id="stealth" viewBox="0 0 10 10" refX="9.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <marker id="stealth" viewBox="0 0 10 10" refX="9.2" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M 0,1.4 L 10,5 L 0,8.6 L 2.4,5 Z" fill="#404040" />
     </marker>
     <style>
       .label-bold {
         font-family: "Times New Roman", "Liberation Serif", "DejaVu Serif", Georgia, serif;
-        font-size: 13.5px;
+        font-size: 11.5px;
         font-weight: 700;
         fill: #1a1a1a;
         text-anchor: middle;
       }
       .label-reg {
         font-family: "Times New Roman", "Liberation Serif", "DejaVu Serif", Georgia, serif;
-        font-size: 12.5px;
+        font-size: 10.5px;
         font-weight: 400;
         fill: #222222;
         text-anchor: middle;
       }
       .label-group {
         font-family: "Times New Roman", "Liberation Serif", "DejaVu Serif", Georgia, serif;
-        font-size: 11.5px;
+        font-size: 10px;
         font-style: italic;
         fill: #333333;
         text-anchor: middle;
@@ -28,101 +28,101 @@
       .box-src {
         fill: #E0E0E0;
         stroke: #4D4D4D;
-        stroke-width: 1.4;
+        stroke-width: 1.2;
       }
       .box-proc {
         fill: #EBEBFF;
         stroke: #4D4D4D;
-        stroke-width: 1.4;
+        stroke-width: 1.2;
       }
       .box-val {
         fill: #FFF0E0;
         stroke: #4D4D4D;
-        stroke-width: 1.4;
+        stroke-width: 1.2;
       }
       .box-group {
         fill: #F5F5F5;
         stroke: #666666;
-        stroke-width: 1.2;
-        stroke-dasharray: 5,4;
+        stroke-width: 1.1;
+        stroke-dasharray: 4,3;
       }
       .arrow {
         fill: none;
         stroke: #404040;
-        stroke-width: 1.5;
+        stroke-width: 1.3;
         marker-end: url(#stealth);
       }
     </style>
   </defs>
 
   <!-- Background -->
-  <rect width="620" height="668" fill="#FFFFFF" />
+  <rect width="480" height="484" fill="#FFFFFF" />
 
   <!-- Validation background group -->
-  <text x="310" y="438" class="label-group">Validation</text>
-  <rect x="34" y="446" width="552" height="100" rx="5" ry="5" class="box-group" />
+  <text x="240" y="322" class="label-group">Validation</text>
+  <rect x="28" y="328" width="424" height="74" rx="4" ry="4" class="box-group" />
 
   <!-- Row 1: Sources -->
-  <rect x="32" y="20" width="174" height="64" rx="4" ry="4" class="box-src" />
-  <text x="119" y="47" class="label-bold">IEEE Xplore</text>
-  <text x="119" y="65" class="label-reg">manual export</text>
+  <rect x="27" y="14" width="134" height="48" rx="3" ry="3" class="box-src" />
+  <text x="94" y="34" class="label-bold">IEEE Xplore</text>
+  <text x="94" y="49" class="label-reg">manual export</text>
 
-  <rect x="223" y="20" width="174" height="64" rx="4" ry="4" class="box-src" />
-  <text x="310" y="47" class="label-bold">Compendex</text>
-  <text x="310" y="65" class="label-reg">manual export</text>
+  <rect x="173" y="14" width="134" height="48" rx="3" ry="3" class="box-src" />
+  <text x="240" y="34" class="label-bold">Compendex</text>
+  <text x="240" y="49" class="label-reg">manual export</text>
 
-  <rect x="414" y="20" width="174" height="64" rx="4" ry="4" class="box-src" />
-  <text x="501" y="47" class="label-bold">OSTI.gov</text>
-  <text x="501" y="65" class="label-reg">API</text>
+  <rect x="319" y="14" width="134" height="48" rx="3" ry="3" class="box-src" />
+  <text x="386" y="34" class="label-bold">OSTI.gov</text>
+  <text x="386" y="49" class="label-reg">API</text>
 
   <!-- Row 2: Merge and deduplication -->
-  <rect x="38" y="124" width="544" height="64" rx="4" ry="4" class="box-proc" />
-  <text x="310" y="151" class="label-bold">Merge and deduplication</text>
-  <text x="310" y="169" class="label-reg">DOI and title (unique records)</text>
+  <rect x="32" y="90" width="416" height="48" rx="3" ry="3" class="box-proc" />
+  <text x="240" y="110" class="label-bold">Merge and deduplication</text>
+  <text x="240" y="125" class="label-reg">DOI and title (unique records)</text>
 
   <!-- Row 3: Lexical and Semantic ranking -->
-  <rect x="48" y="228" width="246" height="72" rx="4" ry="4" class="box-proc" />
-  <text x="171" y="259" class="label-bold">Lexical ranking</text>
-  <text x="171" y="277" class="label-reg">BM25</text>
+  <rect x="38" y="166" width="190" height="54" rx="3" ry="3" class="box-proc" />
+  <text x="133" y="189" class="label-bold">Lexical ranking</text>
+  <text x="133" y="204" class="label-reg">BM25</text>
 
-  <rect x="326" y="228" width="246" height="72" rx="4" ry="4" class="box-proc" />
-  <text x="449" y="250" class="label-bold">Semantic ranking</text>
-  <text x="449" y="268" class="label-reg">embeddings vs.</text>
-  <text x="449" y="285" class="label-reg">review questions</text>
+  <rect x="252" y="166" width="190" height="54" rx="3" ry="3" class="box-proc" />
+  <text x="347" y="182" class="label-bold">Semantic ranking</text>
+  <text x="347" y="197" class="label-reg">embeddings vs.</text>
+  <text x="347" y="211" class="label-reg">review questions</text>
 
   <!-- Row 4: Rank fusion -->
-  <rect x="38" y="344" width="544" height="64" rx="4" ry="4" class="box-proc" />
-  <text x="310" y="371" class="label-bold">Rank fusion</text>
-  <text x="310" y="389" class="label-reg">BM25 + embeddings, final ranking</text>
+  <rect x="32" y="248" width="416" height="48" rx="3" ry="3" class="box-proc" />
+  <text x="240" y="268" class="label-bold">Rank fusion</text>
+  <text x="240" y="283" class="label-reg">BM25 + embeddings, final ranking</text>
 
   <!-- Row 5: Validation -->
-  <rect x="48" y="460" width="246" height="72" rx="4" ry="4" class="box-val" />
-  <text x="171" y="491" class="label-bold">Recall@<tspan font-style="italic">k</tspan></text>
-  <text x="171" y="509" class="label-reg">against reference studies</text>
+  <rect x="38" y="338" width="190" height="54" rx="3" ry="3" class="box-val" />
+  <text x="133" y="361" class="label-bold">Recall@<tspan font-style="italic">k</tspan></text>
+  <text x="133" y="376" class="label-reg">against reference studies</text>
 
-  <rect x="326" y="460" width="246" height="72" rx="4" ry="4" class="box-val" />
-  <text x="449" y="491" class="label-bold">Screening</text>
-  <text x="449" y="509" class="label-reg">manual, <tspan font-style="italic">n</tspan> = 1,000</text>
+  <rect x="252" y="338" width="190" height="54" rx="3" ry="3" class="box-val" />
+  <text x="347" y="361" class="label-bold">Screening</text>
+  <text x="347" y="376" class="label-reg">manual, <tspan font-style="italic">n</tspan> = 1,000</text>
 
   <!-- Row 6: Performance metrics -->
-  <rect x="38" y="582" width="544" height="64" rx="4" ry="4" class="box-proc" />
-  <text x="310" y="609" class="label-bold">Performance metrics</text>
-  <text x="310" y="627" class="label-reg">recall, Cohen's &#954;, reasons for exclusion</text>
+  <rect x="32" y="424" width="416" height="48" rx="3" ry="3" class="box-proc" />
+  <text x="240" y="444" class="label-bold">Performance metrics</text>
+  <text x="240" y="459" class="label-reg">recall, Cohen's &#954;, reasons for exclusion</text>
 
   <!-- Arrows -->
-  <line x1="119" y1="84" x2="119" y2="124" class="arrow" />
-  <line x1="310" y1="84" x2="310" y2="124" class="arrow" />
-  <line x1="501" y1="84" x2="501" y2="124" class="arrow" />
+  <line x1="94" y1="62" x2="94" y2="90" class="arrow" />
+  <line x1="240" y1="62" x2="240" y2="90" class="arrow" />
+  <line x1="386" y1="62" x2="386" y2="90" class="arrow" />
 
-  <line x1="171" y1="188" x2="171" y2="228" class="arrow" />
-  <line x1="449" y1="188" x2="449" y2="228" class="arrow" />
+  <line x1="133" y1="138" x2="133" y2="166" class="arrow" />
+  <line x1="347" y1="138" x2="347" y2="166" class="arrow" />
 
-  <line x1="171" y1="300" x2="171" y2="344" class="arrow" />
-  <line x1="449" y1="300" x2="449" y2="344" class="arrow" />
+  <line x1="133" y1="220" x2="133" y2="248" class="arrow" />
+  <line x1="347" y1="220" x2="347" y2="248" class="arrow" />
 
-  <line x1="171" y1="408" x2="171" y2="460" class="arrow" />
-  <line x1="449" y1="408" x2="449" y2="460" class="arrow" />
+  <line x1="133" y1="296" x2="133" y2="338" class="arrow" />
+  <line x1="347" y1="296" x2="347" y2="338" class="arrow" />
 
-  <line x1="171" y1="532" x2="171" y2="582" class="arrow" />
-  <line x1="449" y1="532" x2="449" y2="582" class="arrow" />
+  <line x1="133" y1="392" x2="133" y2="424" class="arrow" />
+  <line x1="347" y1="392" x2="347" y2="424" class="arrow" />
 </svg>

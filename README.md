@@ -2,7 +2,9 @@
 
 Search, screening, ranking, and analysis scripts supporting the scoping review **"Battery Control and Fault Detection in Islanded PV-BESS Microgrids"** ([GitHub repository](https://github.com/gabrield-1/pv-bess-review-search-analysis)), covering literature retrieval, multi-database deduplication, hybrid BM25 + semantic-embedding ranking, stratified screening management, and figure generation.
 
-![Screening algorithm](01_literature_selection/screening_algorithm.svg)
+<p align="center">
+  <img src="01_literature_selection/screening_algorithm.svg" alt="Screening algorithm" width="440" />
+</p>
 
 *Screening algorithm: records from three databases are merged and deduplicated, ranked with BM25 and with embeddings against the review questions, and fused into a final ranking. Basic top-k recall checks against reference studies (which do not enter the ranking) are supported via `--cited`, while full recall-curve plotting used an auxiliary script not included in this repository; manual screening covers the stratified queue (200 records per topic, 1,000 in total).*
 
