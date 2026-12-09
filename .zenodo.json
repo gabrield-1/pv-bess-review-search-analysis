@@ -1,0 +1,30 @@
+{
+  "title": "pv-bess-review-search-analysis: Search, Screening, Ranking, and Analysis Scripts",
+  "upload_type": "software",
+  "description": "Search, screening, ranking, and analysis scripts supporting the scoping review \"Battery Control and Fault Detection in Islanded PV-BESS Microgrids\". Includes OSTI.gov API retrieval, multi-database deduplication (IEEE Xplore, Compendex, OSTI.gov), hybrid BM25 and sentence-embedding ranking, stratified Reciprocal Rank Fusion screening queue generation, Cohen's kappa / PABAK reporting, and evidence figure generation.",
+  "creators": [
+    {
+      "name": "Gabriel, Delence",
+      "affiliation": "Department of Electrical and Computer Engineering, University of Puerto Rico at Mayagüez, Mayagüez, PR 00681 USA",
+      "orcid": "0009-0006-8836-7334"
+    },
+    {
+      "name": "Manian, Vidya",
+      "affiliation": "Department of Electrical and Computer Engineering, University of Puerto Rico at Mayagüez, Mayagüez, PR 00681 USA",
+      "orcid": "0000-0003-3834-8857"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "systematic review",
+    "scoping review",
+    "microgrid",
+    "battery energy storage system",
+    "PV-BESS",
+    "BM25",
+    "sentence embeddings",
+    "reciprocal rank fusion",
+    "PRISMA"
+  ]
+}

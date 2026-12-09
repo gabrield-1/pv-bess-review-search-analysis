@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Pipeline outputs and caches
+osti_out/
+merged_out/
+embed_out*/
+screen_out/
+pool_scored.csv
+top_200.csv
+*.npy
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

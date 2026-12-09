@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using the metadata below."
+title: "pv-bess-review-search-analysis: Search, Screening, Ranking, and Analysis Scripts"
+type: software
+version: "1.0.0"
+date-released: "2026-12-09"
+license: MIT
+repository-code: "https://github.com/gabrield-1/pv-bess-review-search-analysis"
+abstract: >-
+  Search, screening, ranking, and analysis scripts supporting the scoping review
+  "Battery Control and Fault Detection in Islanded PV-BESS Microgrids". Includes
+  OSTI.gov API retrieval, multi-database deduplication (IEEE Xplore, Compendex,
+  OSTI.gov), hybrid BM25 and sentence-embedding ranking, stratified Reciprocal Rank
+  Fusion screening queues, inter-rater agreement reporting (Cohen's kappa and PABAK),
+  and manuscript figure generation.
+keywords:
+  - systematic review
+  - scoping review
+  - microgrid
+  - battery energy storage system
+  - PV-BESS
+  - information retrieval
+  - BM25
+  - sentence embeddings
+  - reciprocal rank fusion
+  - PRISMA
+authors:
+  - family-names: "Gabriel"
+    given-names: "Delence"
+    affiliation: "Department of Electrical and Computer Engineering, University of Puerto Rico at Mayagüez, Mayagüez, PR 00681 USA"
+    orcid: "https://orcid.org/0009-0006-8836-7334"
+  - family-names: "Manian"
+    given-names: "Vidya"
+    affiliation: "Department of Electrical and Computer Engineering, University of Puerto Rico at Mayagüez, Mayagüez, PR 00681 USA"
+    orcid: "https://orcid.org/0000-0003-3834-8857"
