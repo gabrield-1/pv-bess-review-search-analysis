@@ -16,6 +16,7 @@ pv-bess-review-search-analysis/
 │   ├── osti_fetch.py               # OSTI.gov API retrieval + local full-Boolean filter
 │   ├── merge_dedup.py              # Merge & 3-stage deduplication (IEEE Xplore, Compendex, OSTI.gov)
 │   ├── screening.py                # Exploratory BM25 keyword ranking per review topic
+│   ├── SCREENING_PROTOCOL.md       # Frozen eligibility & screening protocol (v1.1)
 │   └── screening_algorithm.svg     # Screening pipeline diagram shown above
 ├── 02_screening_ranking/
 │   ├── embed_rank.py               # Sentence-transformer ranking against Q1-Q4 & E1-E3
@@ -100,7 +101,7 @@ Optional packages:
    ```
    Outputs: `screen_out/screening_queue.csv`, `screen_out/queue_meta.json`.
 
-6. **Track screening yield, stopping rule, and inter-rater agreement**:
+6. **Track screening yield, stopping rule, and inter-rater agreement** (following the frozen eligibility rules and fixed exclusion codes in [Screening Protocol v1.1](01_literature_selection/SCREENING_PROTOCOL.md)):
    ```bash
    # Check per-round yield and stopping rule (2-round window, 0.05 threshold)
    python 02_screening_ranking/screening_report.py screen_out/screening_queue.csv
