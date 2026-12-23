@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software in your research, please cite it using the metadata below."
 title: "pv-bess-review-search-analysis: Search, Screening, Ranking, and Analysis Scripts"
 type: software
-version: "1.0.0"
-date-released: "2026-12-09"
+version: "1.2.0"
+date-released: "2026-12-23"
 license: MIT
 repository-code: "https://github.com/gabrield-1/pv-bess-review-search-analysis"
 abstract: >-
