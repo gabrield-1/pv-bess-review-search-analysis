@@ -15,7 +15,7 @@ controls how far the queue is generated, not how much is screened; that is gover
 the stopping rule (screening_report.py).
 
 Like the other scripts, this only ranks: it neither includes nor excludes any record.
-Parameters (k = 60, equal weights) match fuse_rank.py and are not tuned on seed papers.
+Parameters (k = 60, equal weights) are fixed a priori and are not tuned on reference studies.
 
 Mapping from BM25 query -> embedding criterion (editable below, TOPICS):
     T3_discharge_control        -> Q1a_discharge
@@ -64,7 +64,7 @@ def label(sub):
 
 
 def to_rank(score):
-    """Rank 1..n by descending score; ties broken by record_id (same as fuse_rank.py)."""
+    """Rank 1..n by descending score; ties broken by record_id."""
     d = pd.DataFrame({"s": score.values, "id": score.index.astype(str)}, index=score.index)
     order = d.sort_values(["s", "id"], ascending=[False, True], kind="mergesort").index
     return pd.Series(np.arange(1, len(order) + 1), index=order).reindex(score.index)

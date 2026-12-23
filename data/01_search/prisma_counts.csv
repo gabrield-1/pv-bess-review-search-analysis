@@ -1,0 +1,22 @@
+concepto,n
+registros cargados (total),42566
+  cargados de IEEE Xplore,25881
+  cargados de Compendex,16575
+  cargados de OSTI.gov,110
+duplicados eliminados (total),13802
+  dentro de IEEE Xplore (cadenas solapadas),4708
+  dentro de Compendex (cadenas solapadas),2898
+  dentro de OSTI.gov (cadenas solapadas),7
+  entre bases distintas,6189
+duplicados por regla:,0
+  por doi,12655
+  por titulo,1147
+  por difuso,0
+registros unicos,28764
+  solo en IEEE Xplore,15039
+  solo en Compendex,7527
+  en IEEE Xplore; Compendex,6095
+  solo en OSTI.gov,43
+  en IEEE Xplore; Compendex; OSTI.gov,34
+  en Compendex; OSTI.gov,21
+  en IEEE Xplore; OSTI.gov,5

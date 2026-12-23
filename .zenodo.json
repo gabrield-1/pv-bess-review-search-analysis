@@ -1,7 +1,7 @@
 {
   "title": "pv-bess-review-search-analysis: Search, Screening, Ranking, and Analysis Scripts",
   "upload_type": "software",
-  "description": "Search, screening, ranking, and analysis scripts supporting the scoping review \"Battery Control and Fault Detection in Islanded PV-BESS Microgrids\". Includes OSTI.gov API retrieval, multi-database deduplication (IEEE Xplore, Compendex, OSTI.gov), hybrid BM25 and sentence-embedding ranking, stratified Reciprocal Rank Fusion screening queue generation, Cohen's kappa / PABAK reporting, and evidence figure generation.",
+  "description": "Search, screening, ranking, and analysis scripts and accompanying pipeline outputs supporting the critical review \"Battery Control and Fault Detection in Islanded PV-BESS Microgrids\". Includes OSTI.gov API retrieval, multi-database deduplication (IEEE Xplore, Compendex, OSTI.gov), hybrid BM25 and sentence-embedding ranking, Reciprocal Rank Fusion and recall@k validation, stratified screening queue generation, Cohen's kappa / PABAK reporting, figure generation, and deduplicated/screening data tables.",
   "creators": [
     {
       "name": "Gabriel, Delence",
@@ -18,7 +18,7 @@
   "access_right": "open",
   "keywords": [
     "systematic review",
-    "scoping review",
+    "critical review",
     "microgrid",
     "battery energy storage system",
     "PV-BESS",

@@ -2,7 +2,7 @@ import matplotlib as mpl
 import matplotlib.pyplot as plt
 from collections import Counter
 
-# 1. Increase base font sizes (9pt - 10pt is the readable standard for papers)
+# Base font settings for two-column print legibility
 mpl.rcParams.update({
     "font.family": "serif",
     "font.size": 9,
@@ -43,8 +43,7 @@ C_MODEL = "#D2D2D2"   # gray!35
 C_CLASS = "#BFBFFF"   # blue!25
 C_GRAPH = "#0000B2"   # blue!70!black
 
-# 2. Match figsize to the actual \textwidth (~7.0 inches in IEEE/ACM)
-# and use constrained_layout=True for clean automatic spacing
+# Two-panel figure sized to \textwidth (~7.0 in)
 fig, (axa, axb) = plt.subplots(
     1, 2, figsize=(7.0, 2.6), 
     gridspec_kw={"width_ratios": [0.55, 0.45]},
@@ -70,7 +69,6 @@ for fam, name, color, hatch, txt in series:
     for i, v in enumerate(vals):
         if v:
             bbox = dict(fc="white", ec="none", pad=1.0) if hatch else None
-            # Inner bar label font size increased to 8.5
             axa.text(i, bottom[i] + v / 2, str(v), ha="center", va="center",
                      fontsize=8.5, fontweight="bold", color=txt, bbox=bbox)
     bottom = [b + v for b, v in zip(bottom, vals)]
@@ -108,7 +106,7 @@ axb.set_xlim(0, N)
 axb.set_xticks([0, 5, 10, 15, 20])
 axb.set_xlabel(f"Number of studies (of {N})")
 
-# Top legend to avoid colliding with the (b) label below
+# Place legend above panel (b) to clear the bottom label
 axb.legend(loc="lower center", bbox_to_anchor=(0.5, 1.02), ncol=3,
            frameon=False, handletextpad=0.4, columnspacing=1.0)
 axb.spines[["top", "right"]].set_visible(False)

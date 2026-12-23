@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Embedding-based ranking of unique records (scoping review, IEEE Access).
+Embedding-based ranking of unique records (critical review, IEEE Access).
 
 Compares title + abstract of each record against the eligibility criteria and
 the four review questions (Q1 to Q4), written as full sentences. Does not use
@@ -308,7 +308,7 @@ def main():
     print("Best question among selected:", top["best_topic"].value_counts().to_dict())
     print("Best question across full pool:", df["best_topic"].value_counts().to_dict())
 
-    # Minimal diagnostic (full recall curve is in seed_recall.py)
+    # Top-k recall diagnostic
     if args.cited:
         cited = {norm_key(t) for t in open(args.cited, encoding="utf-8") if t.strip()}
         keys = df["title"].map(norm_key)

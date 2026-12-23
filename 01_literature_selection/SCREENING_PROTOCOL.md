@@ -12,7 +12,7 @@
 
 ## Screening Criteria for the Second Reviewer
 
-Version 1, draft for the pilot. Review: *Battery Control and Fault Detection in Islanded PV-BESS Microgrids* (scoping review for IEEE Access).
+Version 1, draft for the pilot. Review: *Battery Control and Fault Detection in Islanded PV-BESS Microgrids* (critical review for IEEE Access).
 
 ### Your Task
 

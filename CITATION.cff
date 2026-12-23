@@ -7,15 +7,16 @@ date-released: "2026-12-09"
 license: MIT
 repository-code: "https://github.com/gabrield-1/pv-bess-review-search-analysis"
 abstract: >-
-  Search, screening, ranking, and analysis scripts supporting the scoping review
-  "Battery Control and Fault Detection in Islanded PV-BESS Microgrids". Includes
-  OSTI.gov API retrieval, multi-database deduplication (IEEE Xplore, Compendex,
-  OSTI.gov), hybrid BM25 and sentence-embedding ranking, stratified Reciprocal Rank
-  Fusion screening queues, inter-rater agreement reporting (Cohen's kappa and PABAK),
-  and manuscript figure generation.
+  Search, screening, ranking, and analysis scripts and accompanying pipeline
+  outputs supporting the critical review "Battery Control and Fault Detection in
+  Islanded PV-BESS Microgrids". Includes OSTI.gov API retrieval, multi-database
+  deduplication (IEEE Xplore, Compendex, OSTI.gov), hybrid BM25 and
+  sentence-embedding ranking, Reciprocal Rank Fusion and recall@k validation,
+  stratified screening queues, inter-rater agreement reporting (Cohen's kappa and
+  PABAK), figure generation, and deduplicated/screening data tables.
 keywords:
   - systematic review
-  - scoping review
+  - critical review
   - microgrid
   - battery energy storage system
   - PV-BESS

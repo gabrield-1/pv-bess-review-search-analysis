@@ -1,0 +1,59 @@
+Optimal Network Reconfiguration and Scheduling With Hardware-in-the-Loop Validation for Improved Microgrid Resilience
+Architecture and Operational Control for Resilient Microgrids-A University Case Study
+Microgrid Modeling for Stability Analysis
+Haiti Rapid Crisis Impact Assessment
+Adapting Agrivoltaics for Solar Mini-Grids in Haiti
+Haiti: Fuel Crisis and Social Unrest: Impact on the Humanitarian Situation as of 29 September 2022
+Techno-Economic Analysis of a PV-Wind-Battery for a Remote Community in Haiti
+Resilient and Sustainable Power: Modernizing the Urban Electric Grid in Caguas, Puerto Rico
+Estudio de una red inteligente (microgrid) para satisfacer la demanda electrica del nucleo poblacional de Gonaives [Study of a smart microgrid to meet the electricity demand of the Gonaives urban center]
+Algorithmic Formulation for Network Resilience Enhancement by Optimal DER Hosting and Placement
+A Review of Modeling, Management, and Applications of Grid-Connected Li-Ion Battery Storage Systems
+Co-Estimation of State-of-Charge and State-of-Health for Lithium-Ion Batteries Using an Enhanced Electrochemical Model
+On Equivalent Circuit Model-Based State-of-Charge Estimation for Lithium-Ion Batteries in Electric Vehicles
+Causal Physics-Infused Hybrid Learning (CPIHL) Framework for Next-Gen Battery Health Forecasting
+A Lithium-Ion Battery RUL Prediction Method Based on ConvTrans and tAPE Under Capacity Regeneration Noise and Low-Dimensional Time Series Data
+Early Diagnosis of Battery Faults Through an Unsupervised Health Scoring Method for Real-World Applications
+Optimization of Lithium-Ion Battery Charging Strategies From a Thermal Safety Perspective
+A Control Strategy for a Standalone PV-Battery System Operating at SoC Boundaries With DC-Link Ripple Management
+Imbalance-Aware Scheduling for PV-Battery Storage Systems Using Deep Reinforcement Learning
+An Augmented Lagrangian-Based Safe Reinforcement Learning Algorithm for Carbon-Oriented Optimal Scheduling of EV Aggregators
+Robust Deep Reinforcement Learning for Volt-VAR Optimization in Active Distribution System Under Uncertainty
+Battery Health-Aware and Deep Reinforcement Learning-Based Energy Management for Naturalistic Data-Driven Driving Scenarios
+Distributed Event-Triggered Secondary Frequency Regulation by Sharing HESS Power in Microgrids
+Resilient Distributed Secondary Control of Battery Energy Storage Systems in Islanded Microgrids
+A Protection System for Inverter Interfaced Microgrids
+Explainable AI for Fault Detection and Classification in Microgrids
+AI-Enhanced Inverter Fault and Anomaly Detection System for Distributed Energy Resources in Microgrids
+Intelligent Fault Detection in Power Grids Using Deep Learning Algorithms
+Intelligent Fault Detection in AC Microgrid Using Ensemble Learning Technique and Data-Driven Clustering
+Spatial-Temporal Recurrent Graph Neural Networks for Fault Diagnostics in Power Distribution Systems
+Power Distribution Network Topology Detection Using Dual-Graph Structure Graph Neural Network Model
+Graph Convolutional Network-Based Topology Embedded Deep Reinforcement Learning for Voltage Stability Control
+Physics-Informed Graphical Representation-Enabled Deep Reinforcement Learning for Robust Distribution System Voltage Control
+From Graph Theory to Graph Neural Networks (GNNs): The Opportunities of GNNs in Power Electronics
+Edge Intelligence for Smart Grid: A Survey on Application Potentials
+Exploring the Boundaries of On-Device Inference: When Tiny Falls Short, Go Hierarchical
+Adaptive Fault Detection Based on Neural Networks and Multiple Sampling Points for Distribution Networks and Microgrids
+Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer
+Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity
+Sparse Mixture-of-Heads Transformers for Robust and Efficient Jet Tagging
+A Case Study of Residential Electric Service Resiliency through Renewable Energy Following Hurricane Maria
+Embedded, Real-Time, and Distributed Traveling Wave Fault Location Method Using Graph Convolutional Neural Networks
+Graph Neural Networks for Fault Diagnosis in Photovoltaic-Integrated Distribution Networks with Weak Features
+Degradation-Aware Deep Reinforcement Learning for Battery Energy Storage Dispatch in Industrial Microgrids and Its Real-Time Deployment Validation
+Semi-Supervised Classification with Graph Convolutional Networks
+A Review of Safe Reinforcement Learning: Methods, Theories, and Applications
+Constrained Markov Decision Processes
+A Framework for Resilient Community Microgrids: Review of Operational Strategies and Performance Metrics
+Designing resilient decentralized energy systems: The importance of modeling extreme events and long-duration power outages
+A Systematic Review of Hierarchical Control Frameworks in Resilient Microgrids: South Africa Focus
+A Survey of Quantization Methods for Efficient Neural Network Inference
+True cost of electric service: What reliability metrics alone fail to communicate
+Increasing photovoltaic hosting capacity in distribution networks in Puerto Rico: Seasonal and technical characteristics analysis and solutions
+The PRISMA 2020 statement: An updated guideline for reporting systematic reviews
+PRISMA extension for scoping reviews (PRISMA-ScR): Checklist and explanation
+1-D convolutional graph convolutional networks for fault detection in distributed energy systems
+Resilient reinforcement learning for voltage control in an islanded DC microgrid integrating data-driven piezoelectric
+Cyberattack detection in virtualized microgrids using LightGBM and knowledge-distilled classifiers
+Curriculum-Based Reinforcement Learning for Distribution System Critical Load Restoration
